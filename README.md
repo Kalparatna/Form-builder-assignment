@@ -239,7 +239,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Vite](https://vitejs.dev/) - Build tool
 
 ---
-
-**Built with ❤️ by the FormCraft Pro team**
-
-For questions or support, please open an issue on GitHub.
